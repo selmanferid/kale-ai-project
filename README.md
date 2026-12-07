@@ -14,38 +14,45 @@ The project goes beyond conventional question answering: it aims to transform sc
 
 ### How KALE AI aims to work
 
-```mermaid
-flowchart TD
-    subgraph S["Information sources"]
-      direction LR
-      A["Public information"]
-      B["Documents and data"]
-      C["User knowledge"]
-    end
-    A --> D["Research and knowledge mining"]
-    B --> D
-    C --> D
-    D --> E["Knowledge and evidence evaluation"]
-    E --> F["Learning and long-term memory"]
-    F --> G["Reasoning and decision support"]
-    G --> H["Research"] & I["R&D"] & J["Operations and quality"]
-    classDef focus fill:#dff2ef,stroke:#0d9488,color:#115e59,stroke-width:2px;
-    class E focus;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/flow-en-light.svg">
+  <img alt="Conceptual information flow and six intended applications" src="assets/flow-en-light.svg" width="800">
+</picture>
 
 *Conceptual capability map — not an internal implementation diagram.*
 
 ### Continuous learning cycle
 
-```mermaid
-flowchart LR
-    A(["Discover"]) --> B(["Verify"]) --> C(["Learn"]) --> D(["Connect"]) --> E(["Reason"])
-    E -.-> A
-    classDef focus fill:#dff2ef,stroke:#0d9488,color:#115e59,stroke-width:2px;
-    class B,C focus;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/learning-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/learning-en-light.svg">
+  <img alt="Intended continuous learning cycle" src="assets/learning-en-light.svg" width="800">
+</picture>
 
 The intended cycle turns verified discoveries into reusable knowledge and uses knowledge gaps to guide further research.
+
+### Illustrative R&D scenario
+
+Imagine a knowledge system that draws on technical documents, laboratory results, formulations and scientific literature.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/example-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/example-en-light.svg">
+  <img alt="Illustrative knowledge network for carbon black N330: technical and safety data, formulations, suppliers, laboratory tests and scientific publications" src="assets/example-en-light.svg" width="800">
+</picture>
+
+> How might the properties of a conveyor belt rubber compound change if N330 were replaced with N550?
+
+Rather than relying only on general knowledge, the intended system would bring together relevant material information, authorized formulation records, historical laboratory measurements, technical documents and scientific evidence. It would:
+
+- Explain possible technical effects and the conditions under which they might occur.
+- Compare them with relevant historical experience, where available.
+- Identify knowledge gaps and conduct additional research.
+- Distinguish conflicting findings and uncertainties.
+- Suggest further laboratory experiments when necessary.
+
+This hypothetical example illustrates the intended role of KALE AI as an R&D assistant. It contains no actual company records, recipes or measurements and does not describe a capability already accepted for use.
 
 ### Research and development focus
 
@@ -63,14 +70,11 @@ The intended cycle turns verified discoveries into reusable knowledge and uses k
 ### Development journey
 
 <!-- PUBLIC-STATUS:START -->
-```mermaid
-flowchart TD
-    A["1. Foundational infrastructure · Established"] --> B["2. Knowledge and reasoning foundation · In development"]
-    B --> C["3. Learning knowledge system · Early development"]
-    C --> D["4. Autonomous research and coordination · Planned"] --> E["5. Enterprise decision support · Planned"]
-    classDef focus fill:#dff2ef,stroke:#0d9488,color:#115e59,stroke-width:2px;
-    class B focus;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/roadmap-en-light.svg">
+  <img alt="Development journey: knowledge and reasoning foundation in development" src="assets/roadmap-en-light.svg" width="800">
+</picture>
 
 **Current focus:** Building a reliable foundation for knowledge representation, evidence verification and reasoning.
 
@@ -78,18 +82,11 @@ flowchart TD
 
 ### Capability maturity
 
-| Capability | Maturity | Status |
-| --- | :---: | --- |
-| Web research | 🟩🟩🟩⬜⬜ | Experimental |
-| Evidence verification | 🟩🟩🟩⬜⬜ | Experimental |
-| Multi-turn conversation | 🟩🟩🟩⬜⬜ | Experimental |
-| Document analysis | 🟩🟩⬜⬜⬜ | Foundational |
-| Knowledge mining | 🟩🟩⬜⬜⬜ | Foundational |
-| Persistent memory | 🟩🟩⬜⬜⬜ | Foundational |
-| Knowledge relationships | 🟩🟩⬜⬜⬜ | Foundational |
-| Rule-based learning | 🟩🟩⬜⬜⬜ | Foundational |
-| Advanced reasoning | 🟩⬜⬜⬜⬜ | Design |
-| Autonomous research and learning | 🟩⬜⬜⬜⬜ | Design |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/maturity-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/maturity-en-light.svg">
+  <img alt="Qualitative capability maturity: experimental research, verification and conversation; foundational document analysis, mining, memory, relationships and learning; design-level advanced reasoning, agents, autonomy and experience learning." src="assets/maturity-en-light.svg" width="800">
+</picture>
 
 *Five-level qualitative maturity scale: Design · Foundational · Experimental · Validated · Mature. Segments do not represent completion percentages or acceptance results.*
 
@@ -108,38 +105,45 @@ Proje, geleneksel soru-cevap sistemlerinin ötesine geçerek dağınık bilgiler
 
 ### KALE AI nasıl çalışmayı hedefliyor?
 
-```mermaid
-flowchart TD
-    subgraph S["Bilgi kaynakları"]
-      direction LR
-      A["Kamuya açık bilgiler"]
-      B["Belgeler ve veriler"]
-      C["Kullanıcı bilgisi"]
-    end
-    A --> D["Araştırma ve bilgi madenciliği"]
-    B --> D
-    C --> D
-    D --> E["Bilgi ve kanıt değerlendirme"]
-    E --> F["Öğrenme ve kalıcı hafıza"]
-    F --> G["Muhakeme ve karar desteği"]
-    G --> H["Araştırma"] & I["Ar-Ge"] & J["Operasyon ve kalite"]
-    classDef focus fill:#dff2ef,stroke:#0d9488,color:#115e59,stroke-width:2px;
-    class E focus;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-tr-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/flow-tr-light.svg">
+  <img alt="Dört bilgi kaynağından altı hedef kullanım alanına kavramsal bilgi akışı" src="assets/flow-tr-light.svg" width="800">
+</picture>
 
 *Hedeflenen yeteneklerin kavramsal şemasıdır; iç uygulama mimarisi değildir.*
 
 ### Sürekli öğrenme döngüsü
 
-```mermaid
-flowchart LR
-    A(["Araştır"]) --> B(["Doğrula"]) --> C(["Öğren"]) --> D(["İlişkilendir"]) --> E(["Muhakeme et"])
-    E -.-> A
-    classDef focus fill:#dff2ef,stroke:#0d9488,color:#115e59,stroke-width:2px;
-    class B,C focus;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/learning-tr-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/learning-tr-light.svg">
+  <img alt="Hedeflenen sürekli öğrenme döngüsü" src="assets/learning-tr-light.svg" width="800">
+</picture>
 
 Hedeflenen döngüde doğrulanmış keşifler yeniden kullanılabilir bilgiye dönüşür; bilgi eksiklikleri yeni araştırmaları yönlendirir.
+
+### Temsili Ar-Ge senaryosu
+
+KALE AI'ın teknik belgelerden, laboratuvar sonuçlarından, reçetelerden ve bilimsel yayınlardan bilgi edindiğini varsayalım.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/example-tr-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/example-tr-light.svg">
+  <img alt="Karbon siyahı N330 için temsili bilgi ağı: teknik ve güvenlik bilgileri, reçeteler, tedarikçiler, laboratuvar ve bilimsel yayınlar" src="assets/example-tr-light.svg" width="800">
+</picture>
+
+> N330 yerine N550 kullanırsak konveyör bant hamurunun özellikleri nasıl değişebilir?
+
+Hedeflenen sistem yalnızca genel bilgilere dayanmak yerine ilgili hammadde bilgilerini, erişim izni bulunan reçete kayıtlarını, geçmiş laboratuvar ölçümlerini, teknik dokümanları ve bilimsel kaynakları birlikte değerlendirir. Amaç:
+
+- Olası teknik etkileri ve geçerli oldukları koşulları açıklamak.
+- Varsa ilgili geçmiş deneyimlerle karşılaştırmak.
+- Bilgi eksikliklerini belirlemek ve ek araştırma yapmak.
+- Çelişen bulguları ve belirsizlikleri ayırt etmek.
+- Gerekirse yeni laboratuvar deneyleri önermek.
+
+Bu temsili senaryo, KALE AI'ın hedeflenen Ar-Ge yardımcısı rolünü anlatır. Gerçek şirket kayıtları, reçeteler veya ölçüm sonuçları içermez; kabul edilmiş bir mevcut yetenek iddiası değildir.
 
 ### Araştırma ve geliştirme alanları
 
@@ -157,14 +161,11 @@ Hedeflenen döngüde doğrulanmış keşifler yeniden kullanılabilir bilgiye d�
 ### Gelişim aşamaları
 
 <!-- PUBLIC-STATUS-TR:START -->
-```mermaid
-flowchart TD
-    A["1. Temel altyapı · Oluşturuldu"] --> B["2. Bilgi ve muhakeme temeli · Geliştiriliyor"]
-    B --> C["3. Öğrenen bilgi sistemi · Erken geliştirme"]
-    C --> D["4. Otonom araştırma ve koordinasyon · Hedef"] --> E["5. Kurumsal karar desteği · Hedef"]
-    classDef focus fill:#dff2ef,stroke:#0d9488,color:#115e59,stroke-width:2px;
-    class B focus;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-tr-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/roadmap-tr-light.svg">
+  <img alt="Gelişim yolculuğu: bilgi ve muhakeme temeli geliştiriliyor" src="assets/roadmap-tr-light.svg" width="800">
+</picture>
 
 **Mevcut odak:** Bilginin temsil edilmesi, kanıtların doğrulanması ve muhakeme için güvenilir bir temel oluşturmak.
 
@@ -172,18 +173,11 @@ flowchart TD
 
 ### Yetenek olgunluğu
 
-| Yetenek | Olgunluk | Durum |
-| --- | :---: | --- |
-| İnternet araştırması | 🟩🟩🟩⬜⬜ | Deneysel |
-| Bilgi doğrulama | 🟩🟩🟩⬜⬜ | Deneysel |
-| Çok turlu sohbet | 🟩🟩🟩⬜⬜ | Deneysel |
-| Belge analizi | 🟩🟩⬜⬜⬜ | Temel |
-| Bilgi madenciliği | 🟩🟩⬜⬜⬜ | Temel |
-| Kalıcı hafıza | 🟩🟩⬜⬜⬜ | Temel |
-| İlişkisel bilgi ağı | 🟩🟩⬜⬜⬜ | Temel |
-| Kurallı öğrenme | 🟩🟩⬜⬜⬜ | Temel |
-| Gelişmiş muhakeme | 🟩⬜⬜⬜⬜ | Tasarım |
-| Otonom araştırma ve öğrenme | 🟩⬜⬜⬜⬜ | Tasarım |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/maturity-tr-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/maturity-tr-light.svg">
+  <img alt="Nitel yetenek olgunluğu: deneysel araştırma, doğrulama ve sohbet; temel belge analizi, bilgi madenciliği, hafıza, ilişkiler ve öğrenme; tasarım düzeyinde muhakeme, ajanlar, otonomi ve deneyimden öğrenme." src="assets/maturity-tr-light.svg" width="800">
+</picture>
 
 *Beş kademeli nitel olgunluk ölçeği: Tasarım · Temel · Deneysel · Güvenilir · Olgun. Çubuklar tamamlanma yüzdesi veya kabul sonucu değildir.*
 
