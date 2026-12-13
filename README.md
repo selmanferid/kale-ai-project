@@ -4,13 +4,19 @@
 
 [English](#english) · [Türkçe](#türkçe)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-en-light.svg">
+  <img alt="KALE TECHNOLOGY project family: KALE AI and KALE OPS" src="assets/ecosystem-en-light.svg" width="800">
+</picture>
+
 ---
 
 ## English
 
 KALE AI is an ongoing artificial intelligence research and development project. Its vision is to build a knowledge-driven system that can discover information, understand its context, establish meaningful relationships, learn from reliable evidence and support complex decisions.
 
-The project goes beyond conventional question answering: it aims to transform scattered information into a growing, reusable body of knowledge.
+The project goes beyond conventional question answering: it aims to transform scattered information into a growing, reusable body of knowledge. Its local-first approach separates the knowledge base from the model, with the objective of preserving evidence, context and learning history as models evolve.
 
 ### How KALE AI aims to work
 
@@ -56,16 +62,24 @@ This hypothetical example illustrates the intended role of KALE AI as an R&D ass
 
 ### Research and development focus
 
-| Area | Objective |
+KALE AI extends beyond conversation and research. The following map distinguishes documented components, experimental work and long-term objectives.
+
+| Area | Status |
 | --- | --- |
-| Intelligent research | Discover, evaluate and synthesize information from multiple sources. |
-| Knowledge mining | Extract meaningful facts, relationships and patterns from documents and data. |
-| Continuous learning | Retain verified knowledge and incorporate new information over time. |
-| Long-term memory | Preserve knowledge, context and historical changes for future use. |
-| Evidence verification | Distinguish supported information, uncertainty and conflicting evidence. |
-| Reasoning and inference | Connect knowledge and draw traceable conclusions. |
-| Autonomous intelligence | Enable controlled, goal-oriented research and learning. |
-| Enterprise intelligence | Support informed decisions in research, operations, quality and production. |
+| Document understanding | Documented foundation |
+| Local model interaction | Documented foundation |
+| Operational calculation tools | Documented foundation |
+| Knowledge representation | Documented foundation |
+| Governance and evaluation | Documented foundation |
+| Evidence-oriented research | Experimental |
+| Learning and semantic extraction | Experimental |
+| Planning and orchestration | Experimental |
+| Technical R&D reasoning | Experimental |
+| Enterprise memory and archives | Development objective |
+| Autonomous work and proactive intelligence | Development objective |
+| Advanced semantic reasoning | Development objective |
+
+**[Explore the detailed capability catalogue →](docs/capabilities-en.md)**
 
 ### Development journey
 
@@ -73,24 +87,24 @@ This hypothetical example illustrates the intended role of KALE AI as an R&D ass
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/roadmap-en-light.svg">
-  <img alt="Development journey: knowledge and reasoning foundation in development" src="assets/roadmap-en-light.svg" width="800">
+  <img alt="Strategic development sequence" src="assets/roadmap-en-light.svg" width="800">
 </picture>
 
-**Current focus:** Building a reliable foundation for knowledge representation, evidence verification and reasoning.
+**Current focus:** Controlled R&D, strengthening the evaluation foundation and then improving research reliability, real operational calculations and knowledge learning.
 
 **Project stage:** Active R&D — not a production-ready system.
 
-### Capability maturity
+### Capability landscape
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/maturity-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/maturity-en-light.svg">
-  <img alt="Qualitative capability maturity: experimental research, verification and conversation; foundational document analysis, mining, memory, relationships and learning; design-level advanced reasoning, agents, autonomy and experience learning." src="assets/maturity-en-light.svg" width="800">
+  <img alt="Capability landscape: documented foundations, experiments and development objectives" src="assets/maturity-en-light.svg" width="800">
 </picture>
 
-*Five-level qualitative maturity scale: Design · Foundational · Experimental · Validated · Mature. Segments do not represent completion percentages or acceptance results.*
+*Documented foundations indicate tested subcomponents, not acceptance of an entire capability. Experimental work has not completed independent acceptance. Development objectives are not released features.*
 
-**Last updated:** December 7, 2026
+**Last documentation review:** December 13, 2026
 <!-- PUBLIC-STATUS:END -->
 
 The roadmap describes development objectives rather than a list of released capabilities. Progress is evaluated through testing and validation.
@@ -101,7 +115,7 @@ The roadmap describes development objectives rather than a list of released capa
 
 KALE AI, geliştirme süreci devam eden bir yapay zekâ Ar-Ge projesidir. Amacı; bilgiyi keşfedebilen, bağlamıyla anlayabilen, bilgiler arasında anlamlı ilişkiler kurabilen, güvenilir kanıtlardan öğrenebilen ve karmaşık karar süreçlerine destek olabilen bir sistem geliştirmektir.
 
-Proje, geleneksel soru-cevap sistemlerinin ötesine geçerek dağınık bilgileri zamanla büyüyen ve yeniden kullanılabilen bir bilgi birikimine dönüştürmeyi hedefler.
+Proje, geleneksel soru-cevap sistemlerinin ötesine geçerek dağınık bilgileri zamanla büyüyen ve yeniden kullanılabilen bir bilgi birikimine dönüştürmeyi hedefler. Yerel öncelikli yaklaşımı, bilgi havuzunu modelden ayrı tutarak model değişse de kanıtların, bağlamın ve öğrenme geçmişinin korunmasını amaçlar.
 
 ### KALE AI nasıl çalışmayı hedefliyor?
 
@@ -147,16 +161,24 @@ Bu temsili senaryo, KALE AI'ın hedeflenen Ar-Ge yardımcısı rolünü anlatır
 
 ### Araştırma ve geliştirme alanları
 
-| Alan | Hedef |
+KALE AI'ın yetenek kapsamı yalnızca sohbet ve araştırmadan ibaret değildir. Aşağıdaki harita mevcut bileşenleri, deneysel çalışmaları ve uzun vadeli hedefleri birlikte gösterir.
+
+| Alan | Durum |
 | --- | --- |
-| Akıllı araştırma | Farklı kaynaklardaki bilgileri keşfetmek, değerlendirmek ve sentezlemek. |
-| Bilgi madenciliği | Belgelerden ve verilerden anlamlı olgular, ilişkiler ve örüntüler çıkarmak. |
-| Sürekli öğrenme | Doğrulanmış bilgileri saklamak ve yeni bilgilerle geliştirmek. |
-| Uzun süreli hafıza | Bilgileri, bağlamı ve tarihsel değişimleri korumak. |
-| Bilgi doğrulama | Kanıtlanmış bilgiyi, belirsizliği ve çelişkileri ayırt etmek. |
-| Muhakeme ve çıkarım | Bilgileri ilişkilendirerek izlenebilir sonuçlara ulaşmak. |
-| Otonom zekâ | Kontrollü ve hedef odaklı araştırma ve öğrenme gerçekleştirmek. |
-| Kurumsal zekâ | Ar-Ge, operasyon, kalite ve üretimde karar süreçlerini desteklemek. |
+| Belge anlama | Belgelenmiş temel |
+| Yerel model etkileşimi | Belgelenmiş temel |
+| Operasyonel hesap araçları | Belgelenmiş temel |
+| Bilginin temsili | Belgelenmiş temel |
+| Yönetişim ve değerlendirme | Belgelenmiş temel |
+| Kanıt odaklı araştırma | Deneysel |
+| Öğrenme ve anlamsal çıkarım | Deneysel |
+| Planlama ve orkestrasyon | Deneysel |
+| Teknik Ar-Ge muhakemesi | Deneysel |
+| Kurumsal hafıza ve arşivler | Geliştirme hedefi |
+| Otonom iş ve proaktif zekâ | Geliştirme hedefi |
+| Gelişmiş anlamsal muhakeme | Geliştirme hedefi |
+
+**[Ayrıntılı yetenek kataloğu →](docs/capabilities-tr.md)**
 
 ### Gelişim aşamaları
 
@@ -164,24 +186,24 @@ Bu temsili senaryo, KALE AI'ın hedeflenen Ar-Ge yardımcısı rolünü anlatır
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-tr-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/roadmap-tr-light.svg">
-  <img alt="Gelişim yolculuğu: bilgi ve muhakeme temeli geliştiriliyor" src="assets/roadmap-tr-light.svg" width="800">
+  <img alt="Stratejik gelişim sırası" src="assets/roadmap-tr-light.svg" width="800">
 </picture>
 
-**Mevcut odak:** Bilginin temsil edilmesi, kanıtların doğrulanması ve muhakeme için güvenilir bir temel oluşturmak.
+**Mevcut odak:** Kontrollü Ar-Ge; değerlendirme temelini güçlendirmek, ardından araştırma güvenilirliği, gerçek iş hesapları ve bilgi öğrenmesini geliştirmek.
 
 **Proje durumu:** Aktif Ar-Ge — henüz üretim kullanımına hazır değil.
 
-### Yetenek olgunluğu
+### Yetenek haritası
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/maturity-tr-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/maturity-tr-light.svg">
-  <img alt="Nitel yetenek olgunluğu: deneysel araştırma, doğrulama ve sohbet; temel belge analizi, bilgi madenciliği, hafıza, ilişkiler ve öğrenme; tasarım düzeyinde muhakeme, ajanlar, otonomi ve deneyimden öğrenme." src="assets/maturity-tr-light.svg" width="800">
+  <img alt="Yetenek haritası: belgelenmiş temeller, deneyler ve geliştirme hedefleri" src="assets/maturity-tr-light.svg" width="800">
 </picture>
 
-*Beş kademeli nitel olgunluk ölçeği: Tasarım · Temel · Deneysel · Güvenilir · Olgun. Çubuklar tamamlanma yüzdesi veya kabul sonucu değildir.*
+*Belgelenmiş temel, test edilmiş alt bileşenleri gösterir; tüm yeteneğin kabul edildiği anlamına gelmez. Deneysel çalışmalar bağımsız kabulü tamamlamamıştır. Geliştirme hedefleri yayımlanmış özellik değildir.*
 
-**Son güncelleme:** 7 Aralık 2026
+**Son dokümantasyon incelemesi:** 13 Aralık 2026
 <!-- PUBLIC-STATUS-TR:END -->
 
 Yol haritası yayımlanmış özellikleri değil, geliştirme hedeflerini gösterir. İlerleme test ve doğrulama süreçleriyle değerlendirilir.
@@ -190,6 +212,6 @@ Yol haritası yayımlanmış özellikleri değil, geliştirme hedeflerini göste
 
 ## About this repository / Bu depo hakkında
 
-This repository is the public project overview of KALE AI. Source code, implementation details, proprietary data and internal development records remain private.
+KALE TECHNOLOGY is the shared project identity of KALE AI and [KALE OPS](https://github.com/selmanferid/Kale-OPS). This repository is the public project overview of KALE AI. Source code, implementation details, proprietary data and internal development records remain private.
 
-Bu depo KALE AI'ın kamuya açık proje tanıtımıdır. Kaynak kodları, uygulama ayrıntıları, özel veriler ve iç geliştirme kayıtları yayımlanmaz.
+KALE TECHNOLOGY, KALE AI ve [KALE OPS](https://github.com/selmanferid/Kale-OPS) için ortak proje kimliğidir. Bu depo KALE AI'ın kamuya açık proje tanıtımıdır. Kaynak kodları, uygulama ayrıntıları, özel veriler ve iç geliştirme kayıtları yayımlanmaz.
