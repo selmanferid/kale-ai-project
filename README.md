@@ -7,8 +7,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-en-light.svg">
-  <img alt="KALE TECHNOLOGY project family: KALE AI and KALE OPS" src="assets/ecosystem-en-light.svg" width="800">
+  <img alt="KALE TECHNOLOGY project family: KALE AI, KALE OPS and KALE QMS" src="assets/ecosystem-en-light.svg" width="800">
 </picture>
+
+**KALE AI** · [KALE OPS](https://github.com/selmanferid/Kale-OPS) · [KALE QMS](https://github.com/selmanferid/Kale-QMS)
 
 ---
 
@@ -212,6 +214,6 @@ Yol haritası yayımlanmış özellikleri değil, geliştirme hedeflerini göste
 
 ## About this repository / Bu depo hakkında
 
-KALE TECHNOLOGY is the shared project identity of KALE AI and [KALE OPS](https://github.com/selmanferid/Kale-OPS). This repository is the public project overview of KALE AI. Source code, implementation details, proprietary data and internal development records remain private.
+KALE TECHNOLOGY is the shared project identity of KALE AI, [KALE OPS](https://github.com/selmanferid/Kale-OPS) and [KALE QMS](https://github.com/selmanferid/Kale-QMS) (concept stage; scope under definition). This repository is the public project overview of KALE AI. Source code, implementation details, proprietary data and internal development records remain private.
 
-KALE TECHNOLOGY, KALE AI ve [KALE OPS](https://github.com/selmanferid/Kale-OPS) için ortak proje kimliğidir. Bu depo KALE AI'ın kamuya açık proje tanıtımıdır. Kaynak kodları, uygulama ayrıntıları, özel veriler ve iç geliştirme kayıtları yayımlanmaz.
+KALE TECHNOLOGY; KALE AI, [KALE OPS](https://github.com/selmanferid/Kale-OPS) ve [KALE QMS](https://github.com/selmanferid/Kale-QMS) (kavramsal aşama; kapsamı belirleniyor) için ortak proje kimliğidir. Bu depo KALE AI'ın kamuya açık proje tanıtımıdır. Kaynak kodları, uygulama ayrıntıları, özel veriler ve iç geliştirme kayıtları yayımlanmaz.
